@@ -1,0 +1,36 @@
+West Haven Screens: License
+
+Copyright (c) 2026 West Haven. All rights reserved.
+NDI(R) is a registered trademark of Vizrt NDI AB. The NDI software included in
+this app is copyright (c) Vizrt NDI AB and NDI, Inc. More about NDI: https://ndi.video
+
+By installing or using this app you agree to the following.
+
+1. Use. This app is made for West Haven and the groups that meet there. You may
+   install and use it for them. You may not sell it or pass on changed copies.
+
+2. NDI. This app includes parts of the NDI SDK ("NDI Software"). You may not, and
+   may not try to:
+   a. modify the NDI Software or any part of it;
+   b. reverse engineer, disassemble or recompile the NDI Software, or any protocol
+      it uses, whether sent or received over a network or used within a computer;
+   c. get around any technical limitation in the NDI Software;
+   d. remove, hide or change any proprietary notice or label on or in it.
+   Anyone who develops a product with this app must follow the NDI SDK license
+   (http://ndi.link/ndisdk_license), keep that product currently and completely
+   compatible with NDI, and include the terms of this section and of sections 3
+   and 4 in their own license agreement.
+
+3. No warranty. This app is provided "as is", without warranty of any kind,
+   express or implied, from West Haven, or from NDI or any of its licensors,
+   including warranties of merchantability, fitness for a particular purpose,
+   title and non-infringement. To the extent the law allows, neither West Haven,
+   nor NDI, nor any of its licensors is liable for any damages, direct, indirect,
+   incidental or consequential, arising from the use of this app.
+
+4. Export. You must follow all export laws and regulations of the United States,
+   and may not export this app or any part of it, directly or indirectly, in
+   violation of them.
+
+5. Other software. This app also includes free software by others, under the
+   licenses in the Licenses folder inside the app (Contents/Resources/Licenses).
